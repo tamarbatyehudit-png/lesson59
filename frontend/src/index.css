@@ -1,0 +1,386 @@
+/* ─── Reset & Base ─────────────────────────────── */
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+body {
+  font-family: 'Segoe UI', sans-serif;
+  background-color: #f0eeea;
+  color: #2c2c2c;
+  font-size: 16px;
+  line-height: 1.6;
+}
+
+/* ─── Navbar ────────────────────────────────────── */
+.navbar {
+  background-color: #2e2e2e;
+  padding: 0 2.5rem;
+  height: 64px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  border-bottom: 2px solid #4a7c6f;
+}
+
+.navbar-brand {
+  color: #f0eeea;
+  font-size: 1.1rem;
+  font-weight: 600;
+  letter-spacing: 0.02em;
+  text-decoration: none;
+}
+
+.navbar-links {
+  display: flex;
+  gap: 2rem;
+  list-style: none;
+}
+
+.navbar-links a {
+  color: #c8c6c2;
+  text-decoration: none;
+  font-size: 0.95rem;
+  transition: color 180ms ease;
+}
+
+.navbar-links a:hover,
+.navbar-links a.active {
+  color: #f0eeea;
+}
+
+/* ─── Page Layout ───────────────────────────────── */
+.page {
+  max-width: 960px;
+  margin: 0 auto;
+  padding: 3rem 2rem;
+}
+
+.page h1 {
+  font-size: 1.75rem;
+  font-weight: 600;
+  margin-bottom: 1.5rem;
+  color: #1e1e1e;
+}
+
+/* ─── Home Hero ─────────────────────────────────── */
+.home-hero {
+  display: flex;
+  align-items: center;
+  gap: 4rem;
+  padding-top: 2rem;
+}
+
+.home-text {
+  flex: 1;
+}
+
+.home-tagline {
+  font-size: 0.85rem;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  color: #4a7c6f;
+  margin-bottom: 0.75rem;
+  font-weight: 500;
+}
+
+.home-text h1 {
+  font-size: 2.5rem;
+  font-weight: 700;
+  color: #1a1a1a;
+  margin-bottom: 1rem;
+  line-height: 1.2;
+}
+
+.home-desc {
+  color: #5a5a5a;
+  font-size: 1rem;
+  line-height: 1.8;
+  max-width: 42ch;
+  margin-bottom: 2rem;
+}
+
+.home-svg {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+}
+
+.home-svg img {
+  width: 100%;
+  max-width: 420px;
+}
+
+/* ─── About Layout ──────────────────────────────── */
+.about-layout {
+  display: flex;
+  gap: 3rem;
+  align-items: flex-start;
+}
+
+.about-cards {
+  flex: 1;
+}
+
+.about-img {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding-top: 1rem;
+}
+
+.about-img img {
+  width: 100%;
+  max-width: 380px;
+}
+
+/* ─── Form Card ─────────────────────────────────── */
+.form-card {
+  background: #faf9f7;
+  border: 1px solid #dedad4;
+  border-radius: 10px;
+  padding: 2rem;
+}
+
+.form-card h2 {
+  font-size: 1.1rem;
+  font-weight: 600;
+  margin-bottom: 0.75rem;
+  color: #1e1e1e;
+}
+
+/* ─── Add Meeting Layout ────────────────────────── */
+.add-meeting-layout {
+  display: flex;
+  gap: 3rem;
+  align-items: flex-start;
+}
+
+.add-meeting-img {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding-top: 2rem;
+}
+
+.add-meeting-img img {
+  width: 100%;
+  max-width: 380px;
+}
+
+/* ─── Meeting Form ──────────────────────────────── */
+.meeting-form {
+  display: flex;
+  flex-direction: column;
+  gap: 1.25rem;
+}
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+  gap: 0.4rem;
+}
+
+.form-group label {
+  font-size: 0.875rem;
+  font-weight: 500;
+  color: #444;
+}
+
+.form-group input,
+.form-group select {
+  padding: 0.55rem 0.85rem;
+  border: 1px solid #d0cdc7;
+  border-radius: 6px;
+  font-size: 0.95rem;
+  background: #fff;
+  color: #2c2c2c;
+  outline: none;
+  transition: border-color 180ms ease;
+}
+
+.form-group input:focus,
+.form-group select:focus {
+  border-color: #4a7c6f;
+}
+
+.form-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1rem;
+}
+
+/* ─── Buttons ───────────────────────────────────── */
+.btn {
+  display: inline-block;
+  padding: 0.6rem 1.4rem;
+  border-radius: 6px;
+  font-size: 0.9rem;
+  font-weight: 500;
+  cursor: pointer;
+  border: none;
+  text-decoration: none;
+  transition: background 180ms ease;
+}
+
+.btn-primary {
+  background-color: #2e2e2e;
+  color: #f0eeea;
+}
+
+.btn-primary:hover {
+  background-color: #4a7c6f;
+}
+
+/* ─── Home CTA ──────────────────────────────────── */
+.home-cta {
+  display: inline-block;
+}
+
+/* ─── Team Select ───────────────────────────────── */
+.team-select {
+  padding: 0.55rem 0.85rem;
+  border: 1px solid #d0cdc7;
+  border-radius: 6px;
+  font-size: 0.95rem;
+  background: #fff;
+  color: #2c2c2c;
+  outline: none;
+  margin-bottom: 2rem;
+  min-width: 240px;
+  transition: border-color 180ms ease;
+}
+
+.team-select:focus {
+  border-color: #4a7c6f;
+}
+
+/* ─── Meetings Empty State ──────────────────────── */
+.meetings-empty {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1.25rem;
+  padding: 3rem 0;
+}
+
+.empty-illustration {
+  width: 100%;
+  max-width: 320px;
+  opacity: 0.9;
+}
+
+.meetings-empty p {
+  color: #888;
+  font-size: 0.95rem;
+}
+
+/* ─── Meetings Grid ─────────────────────────────── */
+.meetings-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 1.25rem;
+}
+
+.meeting-card {
+  background: #faf9f7;
+  border: 1px solid #dedad4;
+  border-radius: 10px;
+  padding: 1.25rem 1.5rem;
+}
+
+.meeting-card-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 0.75rem;
+}
+
+.meeting-title {
+  font-weight: 600;
+  font-size: 0.95rem;
+  color: #1e1e1e;
+}
+
+.duration-badge {
+  background-color: #ddeaf0;
+  color: #2a5f74;
+  font-size: 0.78rem;
+  font-weight: 500;
+  padding: 0.2rem 0.6rem;
+  border-radius: 999px;
+}
+
+.meeting-meta {
+  display: flex;
+  gap: 1rem;
+  font-size: 0.83rem;
+  color: #777;
+}
+
+/* ─── Utility ───────────────────────────────────── */
+.text-muted {
+  color: #888;
+  font-size: 0.95rem;
+}
+
+.success-msg {
+  background: #e8f4f1;
+  color: #2e6b5e;
+  border: 1px solid #b8d9d2;
+  border-radius: 6px;
+  padding: 0.6rem 1rem;
+  font-size: 0.9rem;
+  margin-bottom: 1.25rem;
+}
+
+.meeting-meta-column {
+  display: flex;
+  flex-direction: column;
+  gap: 0.4rem;
+  font-size: 0.83rem;
+  color: #777;
+}
+
+.future-meeting {
+  background: #fff4e8;
+  border: 1px solid #f1c38d;
+}
+
+.past-meeting {
+  background: #edf7ee;
+  border: 1px solid #a9d0af;
+}
+
+.meeting-actions {
+  display: flex;
+  gap: 0.75rem;
+  margin-top: 1rem;
+}
+
+.btn-secondary {
+  background-color: #d9d6d1;
+  color: #2e2e2e;
+}
+
+.btn-secondary:hover {
+  background-color: #c9c5bf;
+}
+
+.btn-danger {
+  background-color: #b85c5c;
+  color: white;
+}
+
+.btn-danger:hover {
+  background-color: #9f4c4c;
+}
+
+.error-msg {
+  background: #fbeaea;
+  color: #9b3d3d;
+  border: 1px solid #e5bcbc;
+  border-radius: 6px;
+  padding: 0.6rem 1rem;
+  font-size: 0.9rem;
+  margin-bottom: 1.25rem;
+}
